@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/0thernes/prompt-architect/actions/workflows/ci.yml/badge.svg)](https://github.com/0thernes/prompt-architect/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/0thernes/prompt-architect/actions/workflows/codeql.yml/badge.svg)](https://github.com/0thernes/prompt-architect/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 [![status: PoC→MVP](https://img.shields.io/badge/status-PoC%E2%86%92MVP-orange.svg)](docs/ROADMAP.md)
 [![node:test](https://img.shields.io/badge/tests-37%20passing-brightgreen.svg)](tests/engine.test.mjs)
 
@@ -333,7 +333,7 @@ AUDIT-500 score 425/500.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). © 2026 0thernes.
+**Proprietary — All Rights Reserved.** See [LICENSE](LICENSE). Maintained by Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648); `0_0@0thernes.art`).
 
 The five entropy prompts in [`corpus/0thernes-entropy-corpus.md`](corpus/0thernes-entropy-corpus.md)
 are published under Creative Commons by 0thernes (first featured in a Medium

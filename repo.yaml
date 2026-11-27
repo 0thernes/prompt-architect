@@ -1,0 +1,116 @@
+# Project manifest for the Build Standard for LLMs v1.2.0.
+standard: "1.2.0"
+name: "prompt-architect"
+description: "Schema-driven, non-AI deterministic form-to-prompt builder with YAML generator plugins and zero-build browser PoC."
+owner: "0thernes"
+year: "2026"
+project_type: web-app
+stack: [node]
+flags:
+  public: true
+  package: false
+  visual: true
+  ui: true
+  native: false
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: true
+  perf: false
+  concurrent: false
+  numeric: false
+  experimental: false
+  ml: false
+  formal: false
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: done, evidence: "README.md"}
+  A03: {status: done, evidence: "README.md"}
+  A04: {status: done, evidence: "README.md"}
+  A05: {status: todo, note: "Add screenshot of app/index.html PoC to README"}
+  A06: {status: done, evidence: "LICENSE", note: "Owner-only dilemma: copyright line references legacy LLC name"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION"}
+  A09: {status: done, evidence: "tests/engine.test.mjs"}
+  A10: {status: done, evidence: ".github/workflows/ci.yml"}
+  A11: {status: todo, note: "No git tag release workflow yet"}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: done, evidence: ".gitattributes"}
+  A14: {status: done, evidence: "CONTRIBUTING.md"}
+  A15: {status: done, evidence: "CODE_OF_CONDUCT.md"}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: todo}
+  A18: {status: done, evidence: ".github/ISSUE_TEMPLATE/bug_report.yml"}
+  A19: {status: done, note: "GitHub About description set"}
+  A20: {status: done, evidence: "docs/ARCHITECTURE.md"}
+  A21: {status: done, evidence: "docs/adr/0001-zero-build.md"}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done}
+  A24: {status: done}
+  A25: {status: todo, note: "CI runs ubuntu-latest only; locally verified on Windows"}
+  A26: {status: todo}
+  A27: {status: todo, note: "Local zero-build PoC; no Pages workflow yet"}
+  A28: {status: n/a, note: "Zero-build repo intentionally omits package.json (ADR 0001)"}
+  A29: {status: done, evidence: "docs/ROADMAP.md"}
+  A30: {status: todo}
+  A31: {status: done, evidence: "Makefile"}
+  A32: {status: done, evidence: "AGENTS.md"}
+  A33: {status: n/a, note: "Zero-config browser PoC"}
+  A34: {status: n/a, note: "Static client-side app, not a backend service"}
+  A35: {status: todo}
+  A36: {status: n/a, note: "Not deployed yet"}
+  A37: {status: n/a, note: "No speed claims"}
+  A38: {status: partial, evidence: ".htmlvalidate.json", note: "HTML validated; full a11y/i18n planned for v1"}
+  A39: {status: partial, evidence: "corpus/0thernes-entropy-corpus.md"}
+  A40: {status: n/a, note: "Deliberately non-AI; makes zero model calls"}
+  A41: {status: n/a, note: "Not an installable package"}
+  A42: {status: done, evidence: "README.md"}
+  A43: {status: n/a, note: "Not a library package"}
+  A44: {status: partial, evidence: "docs/FAQ.md", note: "FAQ exists; no standalone glossary"}
+  A45: {status: n/a, note: "No personal data, accounts, telemetry, or network calls"}
+  B01: {status: partial, evidence: "REPLICATION.md"}
+  B02: {status: n/a, note: "No package manifest (ADR 0001); validator tools major-pinned in CI"}
+  B03: {status: done, evidence: "tests/engine.test.mjs"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tests/engine.test.mjs"}
+  B06: {status: done, evidence: "tests/engine.test.mjs"}
+  B07: {status: partial, evidence: "CHANGELOG.md"}
+  B08: {status: todo}
+  B09: {status: done, evidence: "scripts/validate.mjs"}
+  B10: {status: todo}
+  B11: {status: todo}
+  B12: {status: todo}
+  B13: {status: todo}
+  B14: {status: todo}
+  B15: {status: n/a, note: "Pure JavaScript, no native code"}
+  B16: {status: n/a, note: "Pure JavaScript, no native code"}
+  B17: {status: partial, evidence: ".htmlvalidate.json"}
+  B18: {status: todo}
+  B19: {status: n/a, note: "Single-threaded static app"}
+  B20: {status: n/a, note: "Not numerical/scientific software"}
+  B21: {status: n/a, note: "Not a backend service"}
+  B22: {status: n/a, note: "PoC template engine"}
+  B23: {status: n/a, note: "PoC template engine"}
+  B24: {status: n/a, note: "PoC template engine"}
+  B25: {status: n/a, note: "PoC template engine"}
+  B26: {status: n/a, note: "No speed claims"}
+  B27: {status: n/a, note: "No speed claims"}
+  B28: {status: n/a, note: "No experimental or statistical claims"}
+  B29: {status: n/a, note: "No experimental claims"}
+  B30: {status: n/a, note: "No experimental claims"}
+  B31: {status: n/a, note: "No experimental claims"}
+  B32: {status: n/a, note: "No experimental claims"}
+  B33: {status: n/a, note: "No ML model"}
+  B34: {status: n/a, note: "No generative AI calls"}
+  B35: {status: partial, evidence: ".github/workflows/codeql.yml"}
+  B36: {status: done, evidence: "docs/SECURITY-NOTES.md"}
+  B37: {status: todo}
+  B38: {status: todo}
+  B39: {status: n/a, note: "No benchmark dataset"}
+  B40: {status: done, evidence: "docs/AUDIT-500.md"}
+  B41: {status: done, evidence: "LIMITATIONS.md"}
+  B42: {status: done, evidence: "CLAIMS.md"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: done, evidence: "REPLICATION.md"}
+  B45: {status: todo}

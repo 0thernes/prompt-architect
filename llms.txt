@@ -1,0 +1,19 @@
+# Prompt Architect
+
+> Schema-driven, non-AI deterministic form-to-prompt builder with YAML generator plugins and zero-build browser PoC. Built and verified to the Build Standard for LLMs v1.2.0.
+
+Start with AGENTS.md for commands and hard rules.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical agent instructions, hard rules, layout, and known traps
+- [repo.yaml](repo.yaml): Build Standard v1.2.0 manifest and item statuses
+
+## Project docs
+
+- [README.md](README.md): problem, creative modes, plugin architecture, quickstart
+- [CLAIMS.md](CLAIMS.md): every claim mapped to its command, test, and falsification criterion
+- [LIMITATIONS.md](LIMITATIONS.md): PoC scope limits and literal-versus-metaphor table
+- [REPLICATION.md](REPLICATION.md): step-by-step clean-clone verification commands
+- [SECURITY.md](SECURITY.md): non-executable plugin threat model and reporting policy
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): layering and template engine semantics
